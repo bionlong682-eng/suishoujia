@@ -1,0 +1,23 @@
+{
+  "name": "随手夹 · 本机文件整理",
+  "short_name": "随手夹",
+  "description": "面向日常收文件和办公人群的本机文件整理工具官网。",
+  "start_url": "/suishoujia/",
+  "scope": "/suishoujia/",
+  "display": "browser",
+  "background_color": "#f7f8f4",
+  "theme_color": "#006b5a",
+  "lang": "zh-CN",
+  "icons": [
+    {
+      "src": "/suishoujia/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/suishoujia/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

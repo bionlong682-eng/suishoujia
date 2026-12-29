@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /suishoujia/
+Sitemap: https://bionlong682-eng.github.io/suishoujia/sitemap.xml
